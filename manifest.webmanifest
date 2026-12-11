@@ -1,6 +1,6 @@
 {
-  "name": "My Hajj & Umrah Companion",
-  "short_name": "Hajj & Umrah",
+  "name": "My Umrah Companion",
+  "short_name": "Umrah",
   "id": "./",
   "start_url": "./",
   "scope": "./",
@@ -20,5 +20,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "description": "A family-friendly, step-by-step Umrah guide with Tawaf and Sa’ee counters and Arabic, Bengali and English recitations."
 }
