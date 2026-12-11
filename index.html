@@ -76,12 +76,12 @@ h:["Intention / customary wording, not a mandatory spoken formula","https://sunn
 t:["Narrated Talbiyah · Sahih al-Bukhari 1549","https://sunnah.com/bukhari:1549"],
 e:["Narrated mosque supplication · Sahih Muslim 713a","https://sunnah.com/muslim:713a"],
 x:["Narrated mosque supplication · Sahih Muslim 713a","https://sunnah.com/muslim:713a"],
-k:["Narrated at Black Stone alignment · Sahih al-Bukhari 1613","https://sunnah.com/bukhari:1613"],
-r:["Narrated between the two corners · Abu Dawud 1892; Qur’an 2:201","https://sunnah.com/abudawud:1892"],
+k:["Takbir at Black Stone alignment · Bukhari 1613 (also used at Jamarat; see Muslim 1218a)","https://sunnah.com/bukhari:1613"],
+r:["Narrated between the two corners · Abu Dawud 1892 (hasan, al-Albani); Qur’an 2:201","https://sunnah.com/abudawud:1892"],
 s:["Qur’an 2:158, opening excerpt · Sahih Muslim 1218a","https://sunnah.com/muslim:1218a"],
 sfull:["Qur’an 2:158 · reference only","https://quran.com/2/158"],
 z:["Narrated wording · Sahih Muslim 1218a","https://sunnah.com/muslim:1218a"],
-a:["Narrated for Arafah · Jami‘ al-Tirmidhi 3585 (graded hasan by some scholars)","https://sunnah.com/tirmidhi:3585"],
+a:["Reported for Arafah · Tirmidhi 3585; al-Tirmidhi called it hasan gharib, Darussalam grades it weak","https://sunnah.com/tirmidhi:3585"],
 first:["Optional personal dua from supplied Bengali guide p. 6; not established as a fixed Prophetic first-sight dua","https://islamqa.info/en/answers/11932"],
 b:["Optional wording in supplied Bengali guide pp. 10–11; the established Black Stone recitation is takbir","https://sunnah.com/bukhari:1613"],
 m:["Qur’an 2:125 excerpt · Sahih Muslim 1218a","https://sunnah.com/muslim:1218a"],
@@ -120,10 +120,10 @@ S[2][2][2]='Walk anticlockwise, keeping the Ka’bah on your left and passing ou
 S[3][2][2]='Face the Qiblah at Safa and Marwah, say takbir, recite the narrated remembrance three times with personal supplication between repetitions. Do not repeat the opening verse on each length.';
 notes[1].push('The mosque entry and exit cards now use the concise wording of Sahih Muslim 713a. Sending peace upon the Prophet is also narrated (Ibn Majah 772).');
 notes[3].push('The remembrance card uses the specific wording narrated in Sahih Muslim 1218a. Other general forms of dhikr are valid; they are not required additions to this narration.');
-function dua(k){const d=D[k],s=sources[k]||[];return '<div class="dua"><h4>'+esc(d[0])+'</h4>'+(optional.has(k)?'<span class="optional">Optional · not a required formula</span>':'')+'<p class="arabic" lang="ar" dir="rtl">'+esc(d[1])+'</p><div class="eyebrow">English pronunciation</div><p class="pron">'+esc(d[2])+'</p><div class="eyebrow">বাংলা উচ্চারণ · Bengali pronunciation</div><p class="bnpron" lang="bn">'+esc(BN[k]||'')+'</p><div class="eyebrow">English meaning</div><p class="meaning">'+esc(d[3])+'</p><p class="sub dua-source">'+(s[1]?'<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>':esc(s[0]||''))+'</p></div>'}
+function dua(k){const d=D[k],s=sources[k]||[];return '<div class="dua"><h4>'+esc(d[0])+'</h4>'+(optional.has(k)?'<span class="optional">Optional · not a required formula</span>':'')+'<p class="arabic" lang="ar" dir="rtl">'+esc(d[1])+'</p><div class="eyebrow">English pronunciation</div><p class="pron">'+esc(d[2])+'</p><div class="eyebrow">বাংলা উচ্চারণ · Bengali pronunciation</div><p class="bnpron" lang="bn">'+esc(BN[k]||'')+'</p><div class="eyebrow">English meaning</div><p class="meaning">'+esc(d[3])+'</p><p class="sub">ā, ī, ū = long vowels; ʿ = ‘ayn; ʾ = hamzah. Bengali and English are pronunciation aids only.</p><p class="sub dua-source">'+(s[1]?'<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>':esc(s[0]||''))+'</p></div>'}
 function filterDuas(q){const query=q.trim().toLowerCase();let hits=Object.keys(D).filter(k=>(D[k].join(' ')+' '+(BN[k]||'')).toLowerCase().includes(query));$('duaResults').innerHTML=hits.length?hits.map(dua).join(''):'<p>No matching duas. Try another word.</p>'}
 const spots=[
-{title:'Black Stone · start / finish',short:'Black Stone',x:78,y:75,what:'Find the corner with the Black Stone, just before the golden door in the direction of Tawaf. Align with it; say takbir. If you cannot touch it safely, gesture towards it once and continue. Do not push or stop in the flow.',duas:['k']},
+{title:'Black Stone · start / finish',short:'Black Stone',x:78,y:75,what:'Find the silver-framed Black Stone at the corner just before the golden door in the direction of Tawaf. Align with it; say takbir. If you cannot touch it safely, gesture towards it once and continue. Do not push or stop in the flow.',duas:['k']},
 {title:'Golden door & Maqam Ibrahim side',short:'Door side',x:85,y:40,what:'Continue with the Ka’bah on your left, passing its golden door. Maqam Ibrahim is outside this side. No special dua is prescribed for this part; make any personal dua or dhikr.',duas:['praise']},
 {title:'Iraqi Corner',short:'Iraqi Corner',x:77,y:19,what:'Continue anticlockwise. Do not touch or gesture to this corner as a Tawaf ritual. No fixed corner dua.',duas:['praise']},
 {title:'Hijr (Hatim) · curved wall',short:'Hijr / Hatim',x:50,y:10,what:'Walk OUTSIDE the entire semicircular wall. Do not cut through the enclosed area; it is part of the Ka’bah. No fixed dua for the Hijr or waterspout.',duas:['praise']},
